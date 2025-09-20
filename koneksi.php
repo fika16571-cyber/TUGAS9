@@ -1,8 +1,8 @@
 <?php
 $host = "localhost";
-$user = "root";
-$pass = "";
-$db   = "db_perpus";
+$user = "xirpl2-21";
+$pass = "0097050179";
+$db   = "db_xirpl2-21_1";
 
 $koneksi = mysqli_connect($host, $user, $pass, $db);
 
